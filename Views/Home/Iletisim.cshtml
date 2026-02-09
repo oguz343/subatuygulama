@@ -1,0 +1,99 @@
+@{
+    ViewData["Title"] = "İletişim";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center mb-5 text-center">
+        <div class="col-lg-8">
+            <h1 class="fw-bold mb-3">Bizimle İletişime Geçin</h1>
+            <p class="text-muted fs-5">
+                Sorularınız, önerileriniz veya iş birliği talepleriniz için bize yazabilirsiniz.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- İLETİŞİM BİLGİLERİ -->
+        <div class="col-lg-5">
+            <div class="card shadow-sm border-0 h-100">
+                <div class="card-body p-4">
+                    <h4 class="fw-bold mb-4">İletişim Bilgileri</h4>
+
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-geo-alt-fill fs-4 text-primary me-3"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Adres</h6>
+                            <span class="text-muted">İstanbul, Türkiye</span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-3">
+                        <i class="bi bi-telephone-fill fs-4 text-primary me-3"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">Telefon</h6>
+                            <span class="text-muted">+90 555 555 55 55</span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-start mb-4">
+                        <i class="bi bi-envelope-fill fs-4 text-primary me-3"></i>
+                        <div>
+                            <h6 class="fw-semibold mb-1">E-posta</h6>
+                            <span class="text-muted">info@subatuygulama.com</span>
+                        </div>
+                    </div>
+
+                    <hr />
+
+                    <h6 class="fw-semibold mb-3">Bizi Takip Edin</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-primary fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-primary fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-primary fs-4"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="text-primary fs-4"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="col-lg-7">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                    <h4 class="fw-bold mb-4">Bize Mesaj Gönderin</h4>
+
+                    <form method="post">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Ad Soyad</label>
+                                <input type="text" class="form-control" placeholder="Adınızı girin" required />
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">E-posta</label>
+                                <input type="email" class="form-control" placeholder="email@example.com" required />
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Konu</label>
+                                <input type="text" class="form-control" placeholder="Mesaj konusu" />
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Mesaj</label>
+                                <textarea class="form-control" rows="5" placeholder="Mesajınızı yazın..." required></textarea>
+                            </div>
+
+                            <div class="col-12 text-end">
+                                <button type="submit" class="btn btn-primary px-4">
+                                    <i class="bi bi-send"></i> Gönder
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
